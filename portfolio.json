@@ -20,7 +20,8 @@
      "ai": ["Claude Code"], "url": "https://my-metrics2.vercel.app/", "img": "img/W5_my-metrics2.jpg"},
     {"week": 6, "title": "PPT 자동 생성 도구", "line": "회사 PPT 양식대로 보고 장표를 자동으로 만드는 도구",
      "judgment": "양식은 서버가 아니라 각자 브라우저에 저장했다. 회사 양식과 자료를 서버에 남기지 않고 운영비도 들지 않게 하려고 했다. 변환은 Claude API로 자동화하되, 프롬프트 복사 길도 남겼다. API를 쓸 수 없을 때도 작업이 멈추지 않게 하려고 했다. 접속 암호를 걸었다. 외부에 공개된 주소라서 아무나 변환을 돌려 API 비용이 나가는 것을 막아야 했다.",
-     "ai": ["Claude Code", "v0"], "url": "https://ppt-spec-eight.vercel.app", "img": "img/W6_PPT_SPEC.jpg"}
+     "ai": ["Claude Code", "v0"], "url": "https://ppt-spec-eight.vercel.app", "img": "img/W6_PPT_SPEC.jpg"},
+    {"week": 7, "title": "주간 리뷰와 AI 제안 대시보드", "line": "주간 리뷰에서 «AI 제안 받기»를 누르면 이 PC의 Claude Code가 계산된 방안 후보만 읽고 정해진 규칙대로 제안을 쓰고, «이 계획으로 진행»을 누르면 그 제안이 날짜와 함께 남고 제안 대시보드가 열립니다 https://my-analytics2.vercel.app/proposal/?d=2026-12-13", "judgment": "12월 목표까지 3,246만 원이 모자랐다. 시험으로 효과를 잰 구매 버튼 하단 고정(2,353만 원)을 먼저 골랐고, 150~365일 안 산 고객 다시 부르기(743만 원)와 90~149일 다시 부르기(298만 원)를 같이 골랐다. 다시 부르기는 지난번 실제 반응 비율로 셌지만, 연락하지 않은 고객과 비교한 적이 없어 근거가 보통이다. 그래서 대상의 20%는 연락하지 않고 남겨 12/14~12/20 주에 두 묶음의 구매를 비교하기로 했다.", "ai": ["Claude Code", "Playwright", "Vercel"], "url": "https://my-analytics2.vercel.app/proposal/?d=2026-12-13", "img": "img/w7.png"}
   ],
   "proposal": null
 }
